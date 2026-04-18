@@ -1,0 +1,5 @@
+datasource:
+  url: jdbc:postgresql://localhost:5432/mydatabase
+  password: mydatabase
+  username: mydatabase
+  driver-class-name: org.postgresql.Driver

@@ -1,0 +1,32 @@
+spring:
+  profiles:
+    active: dev,api,swagger
+  application:
+    name: OnlineCinema
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  transaction:
+    default-timeout: 30
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: OnlineCinema
+    version: 1.0.0
